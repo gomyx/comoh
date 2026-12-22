@@ -1,6 +1,6 @@
 # comoh
 
-Small Python command for css watch across color values, written so the output can be committed and diffed.
+With a default limit of 3241 findings, small Python command for css watch across color values, written so the output can be committed and diffed.
 
 comoh - css watch for color values, in Python
 
